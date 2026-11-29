@@ -164,6 +164,7 @@ from torchmetrics.retrieval import (
     RetrievalRecall,
     RetrievalRecallAtFixedPrecision,
     RetrievalRPrecision,
+    RetrievalSignedNormalizedDCG,
 )
 from torchmetrics.shape import ProcrustesDisparity
 from torchmetrics.text import (
@@ -837,6 +838,13 @@ def test_plot_methods_special_text_metrics():
             _binary_randint_input,
             _binary_randint_input,
             id="retrieval normalized dcg",
+        ),
+        pytest.param(
+            RetrievalSignedNormalizedDCG,
+            _rand_input,
+            _binary_randint_input,
+            _binary_randint_input,
+            id="retrieval signed normalized dcg",
         ),
         pytest.param(
             RetrievalRecallAtFixedPrecision,

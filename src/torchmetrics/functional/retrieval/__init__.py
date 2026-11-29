@@ -21,6 +21,7 @@ from torchmetrics.functional.retrieval.precision_recall_curve import retrieval_p
 from torchmetrics.functional.retrieval.r_precision import retrieval_r_precision
 from torchmetrics.functional.retrieval.recall import retrieval_recall
 from torchmetrics.functional.retrieval.reciprocal_rank import retrieval_reciprocal_rank
+from torchmetrics.functional.retrieval.signed_ndcg import retrieval_signed_normalized_dcg
 
 __all__ = [
     "retrieval_auroc",
@@ -33,4 +34,5 @@ __all__ = [
     "retrieval_r_precision",
     "retrieval_recall",
     "retrieval_reciprocal_rank",
+    "retrieval_signed_normalized_dcg",
 ]
