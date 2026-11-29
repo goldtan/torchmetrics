@@ -94,6 +94,10 @@ class RetrievalSignedNormalizedDCG(RetrievalMetric):
         ValueError:
             If ``target`` contains values other than ``-1``, ``0`` and ``1`` after removing ``ignore_index``.
 
+    References:
+        *Sign-aware Recommendation Needs Sign-aware Evaluation*, NeurIPS 2026 (Evaluations & Datasets Track),
+        `arXiv:2609.33346 <https://arxiv.org/abs/2609.33346>`_
+
     Example:
         >>> from torch import tensor
         >>> from torchmetrics.retrieval import RetrievalSignedNormalizedDCG
